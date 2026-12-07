@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palabra del día en español · Juego gratis tipo Wordle</title><meta name="description" content="Adivina la palabra de 5 letras del día en 6 intentos. Juego de palabras gratis en español, sin registro, para celular y computador."><link rel="canonical" href="https://janierhub.github.io/juegos/palabra/">
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f7fb;color:#1c2030;line-height:1.55}
+a{color:#2b5cd9}.c{max-width:900px;margin:0 auto;padding:0 18px}header{background:#fff;border-bottom:1px solid #e3e6ef}
+header .c{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px}
+.logo{font-weight:800;text-decoration:none;color:#1c2030}.logo b{background:#2b5cd9;color:#fff;border-radius:6px;padding:1px 6px;margin-right:4px}
+nav a{margin-left:14px;text-decoration:none;font-weight:600;font-size:.95rem}h1{font-size:1.7rem;line-height:1.2;margin:22px 0 8px}
+.panel{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px}label{display:block;font-weight:600;margin:10px 0 4px;font-size:.92rem}
+input,select{width:100%;padding:10px;border:1px solid #cfd4e2;border-radius:8px;font-size:1rem}
+.btn{background:#2b5cd9;color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:1rem;font-weight:600;cursor:pointer}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:7px;border-bottom:1px solid #eceef4;text-align:left}
+.total{font-size:1.1rem}.total strong{display:block;font-size:1.8rem;color:#2b5cd9}.nota{color:#5b6275;font-size:.9rem}
+.art h2{font-size:1.25rem}footer{margin-top:40px;padding:22px 0;color:#5b6275;font-size:.9rem;border-top:1px solid #e3e6ef}footer a{margin-right:14px}
+@media(max-width:600px){.row{grid-template-columns:1fr}nav a{margin-left:0;margin-right:12px}}#tab{display:grid;grid-template-columns:repeat(5,52px);gap:6px;justify-content:center;margin:14px 0}.cel{width:52px;height:52px;border:2px solid #cfd4e2;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:800;background:#fff}
+.si{background:#2e9e5b!important;color:#fff;border-color:#2e9e5b}.casi{background:#d9a52b!important;color:#fff;border-color:#d9a52b}.no{background:#8a90a2!important;color:#fff;border-color:#8a90a2}
+.kf{display:flex;justify-content:center;gap:4px;margin:4px 0}.k{min-width:30px;height:46px;border:0;border-radius:6px;background:#dde1ec;font-weight:700;font-size:1rem;cursor:pointer;padding:0 6px}#msg{text-align:center;font-weight:700;min-height:1.5em}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6552617333444528" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se juega?", "acceptedAnswer": {"@type": "Answer", "text": "Tienes 6 intentos para adivinar una palabra de 5 letras. Verde: la letra está en su lugar. Amarillo: está en la palabra pero en otro lugar. Gris: no está."}}, {"@type": "Question", "name": "¿Cada cuánto cambia la palabra?", "acceptedAnswer": {"@type": "Answer", "text": "Hay una palabra nueva cada día, igual para todos los jugadores."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, es gratis, no necesita registro y funciona en el celular."}}]}</script></head><body>
+<header><div class="c"><a class="logo" href="../"><b>JF</b> Juegos</a>
+<nav><a href="../palabra/">Palabra</a><a href="../2048/">2048</a><a href="../trivia/">Trivia</a><a href="../memoria/">Memoria</a></nav></div></header>
+<main><div class="c">
+<h1>Palabra del día</h1><p>Adivina la palabra de 5 letras en 6 intentos. Cambia cada día.</p>
+<div class="panel"><div id="tab"></div><p id="msg"></p><div id="kb"></div></div>
+<article class="panel art"><h2>Reglas</h2><h3>¿Cómo se juega?</h3><p>Tienes 6 intentos para adivinar una palabra de 5 letras. Verde: la letra está en su lugar. Amarillo: está en la palabra pero en otro lugar. Gris: no está.</p><h3>¿Cada cuánto cambia la palabra?</h3><p>Hay una palabra nueva cada día, igual para todos los jugadores.</p><h3>¿Es gratis?</h3><p>Sí, es gratis, no necesita registro y funciona en el celular.</p></article>
+</div></main>
+<footer><div class="c">© 2026 Janier Quiñones · Gratis y sin registro.<br>
+<a href="https://janierhub.github.io/">Más herramientas</a><a href="https://janierhub.github.io/privacidad/">Privacidad</a><a href="mailto:janierfarid@gmail.com">Contacto</a></div></footer>
+<script>const W=["arbol", "arena", "atlas", "audio", "avion", "bahia", "banco", "barco", "bolsa", "bueno", "burro", "cable", "cacao", "caldo", "calle", "campo", "canal", "canto", "carne", "carro", "casas", "cerca", "cielo", "cinco", "clase", "clima", "cobre", "coche", "color", "corto", "costa", "crema", "cuero", "curso", "dedos", "dulce", "enero", "error", "falda", "fecha", "feria", "flaco", "fruta", "fuego", "fuera", "gafas", "gallo", "ganas", "gente", "globo", "gordo", "grano", "grupo", "guiso", "hielo", "hijos", "horno", "huevo", "igual", "jamon", "joven", "juego", "jugar", "justo", "lapiz", "largo", "latas", "leche", "lento", "libro", "limon", "llama", "lleno", "lomas", "luces", "lucha", "madre", "mango", "mapas", "marca", "mares", "media", "mesas", "metro", "miedo", "mirar", "mismo", "monte", "moral", "mosca", "motor", "mucho", "mundo", "museo", "nadar", "nieve", "noche", "norte", "novio", "nubes", "nuevo", "obras", "ojala", "oreja", "padre", "papel", "parte", "pasto", "patio", "pecho", "perro", "pesca", "piano", "pista", "plata", "playa", "plaza", "poder", "pollo", "primo", "pulpo", "punto", "queso", "radio", "rampa", "reina", "reloj", "ritmo", "robot", "rojas", "rueda", "sabor", "salsa", "salud", "selva", "señal", "siete", "silla", "sitio", "sobre", "sonar", "suelo", "sueño", "tabla", "tarde", "techo", "tejas", "tigre", "tinta", "tomar", "torre", "traje", "trigo", "valle", "vapor", "vasos", "verde", "viaje", "vidas", "vigor", "visto", "volar", "yerba", "zorro"];
+const N=n=>n.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const d=new Date(),dia=Math.floor((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,0,1))/864e5);
+const S=W[((dia*7919)%W.length+W.length)%W.length];let fila=0,act='',fin=false;const tab=document.getElementById('tab'),msg=document.getElementById('msg');
+for(let i=0;i<30;i++){const c=document.createElement('div');c.className='cel';tab.appendChild(c);}
+const teclas='qwertyuiop asdfghjklñ ⏎zxcvbnm⌫'.split(' ');const kb=document.getElementById('kb');const K={};
+teclas.forEach(r=>{const f=document.createElement('div');f.className='kf';[...r].forEach(ch=>{const b=document.createElement('button');b.textContent=ch;b.className='k';b.onclick=()=>tecla(ch);K[ch]=b;f.appendChild(b);});kb.appendChild(f);});
+function pintar(){for(let i=0;i<5;i++)tab.children[fila*5+i].textContent=(act[i]||'').toUpperCase();}
+function tecla(ch){if(fin)return;if(ch==='⌫'||ch==='Backspace'){act=act.slice(0,-1);return pintar();}
+if(ch==='⏎'||ch==='Enter'){if(act.length<5){msg.textContent='Faltan letras';return;}return probar();}
+if(/^[a-zñ]$/.test(ch)&&act.length<5){act+=ch;pintar();}}
+function probar(){const s=[...S],a=[...act],r=Array(5).fill('no');
+a.forEach((c,i)=>{if(c===s[i]){r[i]='si';s[i]=null;}});a.forEach((c,i)=>{if(r[i]!=='si'){const j=s.indexOf(c);if(j>-1){r[i]='casi';s[j]=null;}}});
+r.forEach((x,i)=>{tab.children[fila*5+i].classList.add(x);const k=K[a[i]];if(k&&!k.classList.contains('si'))k.className='k '+x;});
+if(act===S){fin=true;msg.innerHTML='¡Ganaste en '+(fila+1)+' intentos! Vuelve mañana por otra palabra.';return;}
+fila++;act='';if(fila===6){fin=true;msg.textContent='La palabra era: '+S.toUpperCase();}else msg.textContent='';}
+document.addEventListener('keydown',e=>tecla(e.key.length===1?N(e.key)==='n'&&e.key==='ñ'?'ñ':N(e.key):e.key));</script>
+</body></html>
