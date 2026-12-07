@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2048 gratis en español · Juega online sin descargar</title><meta name="description" content="Juega 2048 gratis en el navegador: une las fichas hasta llegar a 2048. Funciona en celular y computador, sin registro ni descargas."><link rel="canonical" href="https://janierhub.github.io/juegos/2048/">
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f7fb;color:#1c2030;line-height:1.55}
+a{color:#2b5cd9}.c{max-width:900px;margin:0 auto;padding:0 18px}header{background:#fff;border-bottom:1px solid #e3e6ef}
+header .c{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px}
+.logo{font-weight:800;text-decoration:none;color:#1c2030}.logo b{background:#2b5cd9;color:#fff;border-radius:6px;padding:1px 6px;margin-right:4px}
+nav a{margin-left:14px;text-decoration:none;font-weight:600;font-size:.95rem}h1{font-size:1.7rem;line-height:1.2;margin:22px 0 8px}
+.panel{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px}label{display:block;font-weight:600;margin:10px 0 4px;font-size:.92rem}
+input,select{width:100%;padding:10px;border:1px solid #cfd4e2;border-radius:8px;font-size:1rem}
+.btn{background:#2b5cd9;color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:1rem;font-weight:600;cursor:pointer}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:7px;border-bottom:1px solid #eceef4;text-align:left}
+.total{font-size:1.1rem}.total strong{display:block;font-size:1.8rem;color:#2b5cd9}.nota{color:#5b6275;font-size:.9rem}
+.art h2{font-size:1.25rem}footer{margin-top:40px;padding:22px 0;color:#5b6275;font-size:.9rem;border-top:1px solid #e3e6ef}footer a{margin-right:14px}
+@media(max-width:600px){.row{grid-template-columns:1fr}nav a{margin-left:0;margin-right:12px}}#t{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;background:#bcb3a5;padding:8px;border-radius:10px;max-width:360px;margin:14px auto;touch-action:none}
+.c2{aspect-ratio:1;border-radius:6px;background:#d8cfc2;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.5rem;color:#5b5048}
+.v2{background:#eee4da}.v4{background:#ede0c8}.v8{background:#f2b179;color:#fff}.v16{background:#f59563;color:#fff}.v32{background:#f67c5f;color:#fff}.v64{background:#f65e3b;color:#fff}
+.v128,.v256,.v512{background:#edcf72;color:#fff;font-size:1.3rem}.v1024,.v2048,.v4096{background:#edc22e;color:#fff;font-size:1.1rem}.pts{display:flex;gap:12px;justify-content:center;align-items:center}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6552617333444528" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se juega 2048?", "acceptedAnswer": {"@type": "Answer", "text": "Desliza (o usa las flechas) para mover todas las fichas. Dos fichas con el mismo número se unen y suman. El objetivo es llegar a la ficha 2048."}}, {"@type": "Question", "name": "¿Se guarda mi récord?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, tu mejor puntaje se guarda en tu navegador."}}, {"@type": "Question", "name": "¿Funciona en el celular?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, desliza el dedo sobre el tablero."}}]}</script></head><body>
+<header><div class="c"><a class="logo" href="../"><b>JF</b> Juegos</a>
+<nav><a href="../palabra/">Palabra</a><a href="../2048/">2048</a><a href="../trivia/">Trivia</a><a href="../memoria/">Memoria</a></nav></div></header>
+<main><div class="c">
+<h1>2048</h1><p>Une fichas iguales hasta llegar a 2048.</p>
+<div class="panel"><div class="pts"><span>Puntos: <b id="p">0</b></span><span>Récord: <b id="r">0</b></span><button class="btn" id="n">Nuevo juego</button></div><div id="t"></div></div>
+<article class="panel art"><h2>Cómo jugar</h2><h3>¿Cómo se juega 2048?</h3><p>Desliza (o usa las flechas) para mover todas las fichas. Dos fichas con el mismo número se unen y suman. El objetivo es llegar a la ficha 2048.</p><h3>¿Se guarda mi récord?</h3><p>Sí, tu mejor puntaje se guarda en tu navegador.</p><h3>¿Funciona en el celular?</h3><p>Sí, desliza el dedo sobre el tablero.</p></article>
+</div></main>
+<footer><div class="c">© 2026 Janier Quiñones · Gratis y sin registro.<br>
+<a href="https://janierhub.github.io/">Más herramientas</a><a href="https://janierhub.github.io/privacidad/">Privacidad</a><a href="mailto:janierfarid@gmail.com">Contacto</a></div></footer>
+<script>const T=document.getElementById('t'),P=document.getElementById('p'),R=document.getElementById('r');let g,pts,rec=0;try{rec=+localStorage.getItem('r2048')||0}catch(e){}
+function nuevo(){g=Array(16).fill(0);pts=0;add();add();dib();}
+function add(){const v=g.map((x,i)=>x?-1:i).filter(i=>i>=0);if(!v.length)return;g[v[Math.floor(Math.random()*v.length)]]=Math.random()<.9?2:4;}
+function dib(){T.innerHTML=g.map(x=>`<div class="c2 v${Math.min(x,4096)}">${x||''}</div>`).join('');P.textContent=pts;if(pts>rec){rec=pts;try{localStorage.setItem('r2048',rec)}catch(e){}}R.textContent=rec;}
+function linea(a){const b=a.filter(x=>x);for(let i=0;i<b.length-1;i++)if(b[i]===b[i+1]){b[i]*=2;pts+=b[i];b.splice(i+1,1);}while(b.length<4)b.push(0);return b;}
+function mov(d){const o=g.join();for(let k=0;k<4;k++){let idx=[0,1,2,3].map(j=>d==='L'?k*4+j:d==='R'?k*4+3-j:d==='U'?j*4+k:(3-j)*4+k);const n=linea(idx.map(i=>g[i]));idx.forEach((i,j)=>g[i]=n[j]);}
+if(g.join()!==o){add();dib();if(fin())setTimeout(()=>alert('Fin del juego. Puntos: '+pts),50);}}
+function fin(){if(g.includes(0))return false;for(let i=0;i<16;i++){if(i%4<3&&g[i]===g[i+1])return false;if(i<12&&g[i]===g[i+4])return false;}return true;}
+document.addEventListener('keydown',e=>{const m={ArrowLeft:'L',ArrowRight:'R',ArrowUp:'U',ArrowDown:'D'}[e.key];if(m){e.preventDefault();mov(m);}});
+let sx,sy;T.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
+T.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.max(Math.abs(dx),Math.abs(dy))<25)return;mov(Math.abs(dx)>Math.abs(dy)?(dx>0?'R':'L'):(dy>0?'D':'U'));});
+document.getElementById('n').onclick=nuevo;nuevo();</script>
+</body></html>
