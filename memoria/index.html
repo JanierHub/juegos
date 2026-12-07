@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es-CO"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juego de memoria gratis · Encuentra las parejas</title><meta name="description" content="Juego de memoria online gratis: voltea las cartas y encuentra las parejas. Ideal para niños y adultos, funciona en el celular."><link rel="canonical" href="https://janierhub.github.io/juegos/memoria/">
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f6f7fb;color:#1c2030;line-height:1.55}
+a{color:#2b5cd9}.c{max-width:900px;margin:0 auto;padding:0 18px}header{background:#fff;border-bottom:1px solid #e3e6ef}
+header .c{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 18px}
+.logo{font-weight:800;text-decoration:none;color:#1c2030}.logo b{background:#2b5cd9;color:#fff;border-radius:6px;padding:1px 6px;margin-right:4px}
+nav a{margin-left:14px;text-decoration:none;font-weight:600;font-size:.95rem}h1{font-size:1.7rem;line-height:1.2;margin:22px 0 8px}
+.panel{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.card{background:#fff;border:1px solid #e3e6ef;border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px}label{display:block;font-weight:600;margin:10px 0 4px;font-size:.92rem}
+input,select{width:100%;padding:10px;border:1px solid #cfd4e2;border-radius:8px;font-size:1rem}
+.btn{background:#2b5cd9;color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:1rem;font-weight:600;cursor:pointer}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:7px;border-bottom:1px solid #eceef4;text-align:left}
+.total{font-size:1.1rem}.total strong{display:block;font-size:1.8rem;color:#2b5cd9}.nota{color:#5b6275;font-size:.9rem}
+.art h2{font-size:1.25rem}footer{margin-top:40px;padding:22px 0;color:#5b6275;font-size:.9rem;border-top:1px solid #e3e6ef}footer a{margin-right:14px}
+@media(max-width:600px){.row{grid-template-columns:1fr}nav a{margin-left:0;margin-right:12px}}#b{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:380px;margin:14px auto}.ca{aspect-ratio:1;font-size:2rem;border:0;border-radius:10px;background:#2b5cd9;cursor:pointer}.ab{background:#fff;border:2px solid #2b5cd9}.ok{background:#e5f4e4;border:2px solid #2e9e5b}</style><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6552617333444528" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se juega?", "acceptedAnswer": {"@type": "Answer", "text": "Voltea dos cartas por turno. Si son iguales, quedan descubiertas. Encuentra todas las parejas con la menor cantidad de movimientos."}}, {"@type": "Question", "name": "¿Para qué sirve?", "acceptedAnswer": {"@type": "Answer", "text": "Es un juego clásico para ejercitar la memoria, ideal para niños y adultos."}}]}</script></head><body>
+<header><div class="c"><a class="logo" href="../"><b>JF</b> Juegos</a>
+<nav><a href="../palabra/">Palabra</a><a href="../2048/">2048</a><a href="../trivia/">Trivia</a><a href="../memoria/">Memoria</a></nav></div></header>
+<main><div class="c">
+<h1>Juego de memoria</h1><p>Encuentra todas las parejas de frutas.</p>
+<div class="panel"><p id="m" style="text-align:center;font-weight:700"></p><div id="b"></div><p style="text-align:center"><button class="btn" id="n">Nuevo juego</button></p></div>
+<article class="panel art"><h2>Cómo jugar</h2><h3>¿Cómo se juega?</h3><p>Voltea dos cartas por turno. Si son iguales, quedan descubiertas. Encuentra todas las parejas con la menor cantidad de movimientos.</p><h3>¿Para qué sirve?</h3><p>Es un juego clásico para ejercitar la memoria, ideal para niños y adultos.</p></article>
+</div></main>
+<footer><div class="c">© 2026 Janier Quiñones · Gratis y sin registro.<br>
+<a href="https://janierhub.github.io/">Más herramientas</a><a href="https://janierhub.github.io/privacidad/">Privacidad</a><a href="mailto:janierfarid@gmail.com">Contacto</a></div></footer>
+<script>const E='🍓🍌🍇🍉🍍🥥🥑🌽'.match(/./gu)||[...'🍓🍌🍇🍉🍍🥥🥑🌽'];const B=document.getElementById('b'),M=document.getElementById('m');let a,ab,bl,mv,par;
+function ini(){a=[...E,...E].map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);ab=[];bl=false;mv=0;par=0;M.textContent='Movimientos: 0';
+B.innerHTML=a.map((x,i)=>`<button class="ca" data-i="${i}"></button>`).join('');B.querySelectorAll('.ca').forEach(b=>b.onclick=()=>vol(b));}
+function vol(b){if(bl||b.classList.contains('ok')||ab.includes(b))return;b.textContent=a[b.dataset.i];b.classList.add('ab');ab.push(b);
+if(ab.length===2){mv++;M.textContent='Movimientos: '+mv;const[x,y]=ab;if(a[x.dataset.i]===a[y.dataset.i]){x.classList.add('ok');y.classList.add('ok');ab=[];par++;if(par===E.length)M.textContent='¡Ganaste en '+mv+' movimientos!';}
+else{bl=true;setTimeout(()=>{ab.forEach(z=>{z.textContent='';z.classList.remove('ab');});ab=[];bl=false;},800);}}}
+document.getElementById('n').onclick=ini;ini();</script>
+</body></html>
