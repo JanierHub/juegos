@@ -1,3 +1,5 @@
+![Juegos JF](https://raw.githubusercontent.com/JanierHub/JanierHub/main/assets/juegos.svg)
+
 # Juegos JF
 
 Juegos HTML5 gratis en español, publicados en https://janierhub.github.io/juegos/ con GitHub Pages.
